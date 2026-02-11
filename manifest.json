@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "4Devs Rápido",
+  "description": "Gere CPF, CNPJ e dados de teste válidos para acelerar desenvolvimento.",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "4Devs Rápido",
+    "default_popup": "popup.html"
+  }
+}
