@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4Devs Rápido</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>4Devs Rápido</h1>
+      <p class="subtitle">Geradores para acelerar testes de dev.</p>
+
+      <section class="actions">
+        <button data-action="cpf">CPF</button>
+        <button data-action="cnpj">CNPJ</button>
+        <button data-action="cnh">CNH</button>
+        <button data-action="rg">RG</button>
+        <button data-action="titulo">Título</button>
+        <button data-action="cep">CEP</button>
+        <button data-action="placa">Placa</button>
+        <button data-action="cartao">Cartão</button>
+        <button data-action="conta">Conta</button>
+        <button data-action="senha">Senha</button>
+        <button data-action="person" class="full">Pessoa completa</button>
+      </section>
+
+      <section class="output">
+        <label for="result">Resultado</label>
+        <textarea id="result" rows="10" readonly></textarea>
+        <button id="copy">Copiar</button>
+        <p id="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
